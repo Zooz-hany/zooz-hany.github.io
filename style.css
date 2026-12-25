@@ -169,8 +169,8 @@ html[dir="ltr"] .facts dd[lang="ar"]{text-align:left}
 @media (max-width:560px){.contact{padding:28px}}
 .contact h2{margin:0 0 8px;font-size:clamp(21px,2.6vw,26px);color:#fff;font-weight:600}
 .contact p{margin:0 0 26px;color:#a9b3b1;font-size:14.5px}
-.contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-@media (max-width:860px){.contact-grid{grid-template-columns:repeat(2,1fr)}}
+.contact-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media (max-width:860px){.contact-grid{grid-template-columns:repeat(2,1fr)}.contact-grid .cbox:last-child{grid-column:1/-1}}
 .cbox{
   display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:10px;
   border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.04);
